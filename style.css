@@ -18,10 +18,9 @@ padding:50px;
 }
 
 header img{
-    width:150px;
-    height:150px;
-    border-radius:50%;
-    object-fit:cover;
+    width:200px;
+    height:auto;
+    border:3px solid white;
     margin-bottom:15px;
 }
 
